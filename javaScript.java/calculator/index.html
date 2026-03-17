@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Calculator</title>
+<script src="script.js"></script>
+
+<style>
+body {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    font-family: "Segoe UI", Arial;
+    text-align: center;
+    margin-top: 80px;
+    color: white;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.calculator {
+    display: inline-block;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+input {
+    width: 210px;
+    height: 45px;
+    font-size: 20px;
+    margin-bottom: 12px;
+    text-align: right;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding-right: 10px;
+}
+
+button {
+    width: 48px;
+    height: 48px;
+    font-size: 18px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #3498db;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Special buttons */
+button:nth-child(4n) {
+    background-color: #e67e22;
+}
+
+button:nth-child(4n):hover {
+    background-color: #d35400;
+}
+
+button:last-child {
+    background-color: #2ecc71;
+}
+
+button:last-child:hover {
+    background-color: #27ae60;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Calculator</h2>
+
+<div class="calculator">
+    <input type="text" id="display" disabled><br>
+
+    <button onclick="press('7')">7</button>
+    <button onclick="press('8')">8</button>
+    <button onclick="press('9')">9</button>
+    <button onclick="press('/')">/</button><br>
+
+    <button onclick="press('4')">4</button>
+    <button onclick="press('5')">5</button>
+    <button onclick="press('6')">6</button>
+    <button onclick="press('*')">*</button><br>
+
+    <button onclick="press('1')">1</button>
+    <button onclick="press('2')">2</button>
+    <button onclick="press('3')">3</button>
+    <button onclick="press('-')">-</button><br>
+
+    <button onclick="press('0')">0</button>
+    <button onclick="clearDisplay()">C</button>
+    <button onclick="calculate()">=</button>
+    <button onclick="press('+')">+</button>
+</div>
+
+</body>
+</html>

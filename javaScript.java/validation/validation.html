@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Validation</title>
+
+<style>
+body {
+    background-color: #fff5f5;
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: #c0392b;
+    font-size: 28px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input {
+    padding: 8px;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 16px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c0392b;
+}
+
+#msg {
+    font-size: 18px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+</style>
+
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<h2>Student Form</h2>
+
+<form onsubmit="return validateForm()">
+
+Name: <input type="text" id="name"><br><br>
+
+Email: <input type="text" id="email"><br><br>
+
+<button type="submit">Submit</button>
+
+<p id="msg"></p>
+
+</form>
+
+</body>
+</html>

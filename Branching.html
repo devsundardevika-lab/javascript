@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Result Checker</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #74ebd5, #ACB6E5);
+        text-align: center;
+        padding: 50px;
+    }
+
+    h2 {
+        color: #2c3e50;
+    }
+
+    input {
+        padding: 10px;
+        font-size: 16px;
+        border: 2px solid #3498db;
+        border-radius: 5px;
+        margin: 10px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #2980b9;
+    }
+
+    #result {
+        font-size: 20px;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+</style>
+
+<script>
+function checkResult() {
+    let marks = document.getElementById("marks").value;
+    let resultText = "";
+
+    if (marks >= 90) {
+        resultText = "🌟 Excellent! You got Grade A+";
+    } else if (marks >= 75) {
+        resultText = "👍 Great job! You got Grade A";
+    } else if (marks >= 50) {
+        resultText = "🙂 Good! You passed with Grade B";
+    } else {
+        resultText = "❌ Sorry, you failed. Try again!";
+    }
+
+    document.getElementById("result").innerHTML = resultText;
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>🎓 Student Result Checker</h2>
+
+<p>Enter your marks below to see your result:</p>
+
+<input type="number" id="marks" placeholder="Enter marks here">
+
+<br>
+
+<button onclick="checkResult()">Check Your Result</button>
+
+<p id="result"></p>
+
+</body>
+</html>
+
